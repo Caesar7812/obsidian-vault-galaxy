@@ -1,0 +1,9 @@
+{
+  "id": "vault-galaxy",
+  "name": "Vault Galaxy",
+  "version": "0.1.1",
+  "minAppVersion": "1.5.0",
+  "description": "노트를 3D 은하로 보여 주는 로컬 전용 그래프. 링크와 의미 유사도를 함께 표시합니다.",
+  "author": "휴먼밸류",
+  "isDesktopOnly": true
+}

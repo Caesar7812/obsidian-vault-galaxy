@@ -1,0 +1,5 @@
+out/
+dist/
+preview/data.js
+__pycache__/
+

@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vault Galaxy · Live demo</title>
+<link rel="stylesheet" href="../src/styles.css">
+<style>
+  html, body { margin: 0; height: 100%; background: #02040a; }
+  #app { position: fixed; inset: 0; }
+  .demo-note { position: fixed; right: 16px; bottom: 14px; z-index: 5; color: #9aa4c4; font: 12px/1.5 system-ui, sans-serif; pointer-events: none; }
+</style>
+</head>
+<body>
+<div id="app"></div>
+<div class="demo-note">Demo vault with fictional notes · drag to rotate · scroll to zoom · click a star</div>
+<script src="../src/galaxy-core.js"></script>
+<script src="data.js"></script>
+<script>
+  window.galaxy = new VaultGalaxyCore.GalaxyApp(document.getElementById('app'), window.PREVIEW_DATA, {
+    onOpen: (id) => console.log('open note:', id),
+  });
+</script>
+</body>
+</html>
